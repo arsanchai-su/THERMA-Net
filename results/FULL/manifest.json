@@ -1,0 +1,50 @@
+{
+ "mode": "FULL",
+ "cfg": {
+  "ds": 8,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "seeds_L2": [
+   0
+  ],
+  "epochs_seq": 100,
+  "patience": 15,
+  "chunk": 128,
+  "lgbm_trees": 800,
+  "mlp_epochs": 25,
+  "levels": [
+   "L0",
+   "L1",
+   "L2"
+  ],
+  "folds": 5,
+  "sigma_epochs": 8
+ },
+ "alpha": 0.1,
+ "dt": 4.0,
+ "n_rows": 166378,
+ "n_profiles": 69,
+ "csv": "measures_v2.csv",
+ "python": "3.13.16",
+ "torch": "2.14.1+cu130",
+ "lightgbm": "4.6.0",
+ "device": "cuda",
+ "canonical_test": [
+  60,
+  62,
+  74
+ ],
+ "canonical_val": [
+  65,
+  72
+ ],
+ "spans": [
+  165,
+  420,
+  795,
+  1185
+ ]
+}

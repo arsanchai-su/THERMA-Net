@@ -1,0 +1,18 @@
+level,model,method,PICP,MPIW,Winkler
+L1,GRU,constant,0.921,5.357,6.25
+L1,LightGBM,constant,0.968,18.946,20.115
+L1,MLP,constant,0.924,17.01,20.763
+L1,Ridge,constant,0.932,10.709,14.289
+L1,THERMA,adaptive (sigma),0.922,7.574,8.662
+L1,THERMA,constant,0.916,6.746,7.756
+L1,THERMA-aug,constant,0.899,5.584,6.945
+L1,THERMA-lam0,constant,0.872,4.812,6.296
+L1,TNN,constant,0.91,10.665,12.305
+L1,TNN-aug,constant,0.896,7.815,9.9
+L2,GRU,constant,0.894,5.917,9.201
+L2,LightGBM,constant,0.841,12.331,26.213
+L2,MLP,constant,0.865,14.22,24.887
+L2,Ridge,constant,0.844,10.091,21.116
+L2,THERMA,adaptive (sigma),0.861,6.136,9.525
+L2,THERMA,constant,0.865,5.607,9.155
+L2,TNN,constant,0.869,6.968,11.007

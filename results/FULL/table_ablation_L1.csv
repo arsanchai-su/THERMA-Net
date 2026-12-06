@@ -1,0 +1,8 @@
+,MSE_mean,MSE_mean,MAX_all,MAX_all,residual_share,residual_share
+,mean,std,mean,std,mean,std
+model,,,,,,
+THERMA,2.675,0.186,6.672,0.632,0.38,0.037
+THERMA-aug,2.894,,7.373,,0.343,
+THERMA-lam0,2.493,,6.387,,0.616,
+TNN,4.34,1.975,8.756,1.002,,
+TNN-aug,6.283,,9.89,,,
